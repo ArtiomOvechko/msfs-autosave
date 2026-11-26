@@ -12,7 +12,7 @@ It doesn't require any additional software to run – install the plugin once an
 
 ## Install
 
-1. Close MSFS and run **dist\MSFSAutosaveSetup.exe** (download it from the repository). You can paste your **MSFS root folder** path or select it with **Browse**, then click **Install**.
+1. Close MSFS and run https://github.com/ArtiomOvechko/msfs-autosave/blob/main/dist/MSFSAutosaveSetup.exe. You can paste your **MSFS root folder** path or select it with **Browse**, then click **Install**.
 
 2. Start MSFS, enter Free Flight, and open **Autosave** from the in-flght toolbar.
 
