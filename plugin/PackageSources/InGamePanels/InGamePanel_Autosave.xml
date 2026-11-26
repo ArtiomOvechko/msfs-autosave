@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SimBase.Document Type="InGamePanels" version="1.0">
+    <Filename>InGamePanel_Autosave.spb</Filename>
+    <InGamePanels.InGamePanelDefinition
+        id="PANEL_MSFS_AUTOSAVE" Name="Autosave"
+        url="html_ui/InGamePanels/Autosave/Autosave.html"
+        resizeDirections="Both" minWidth="24" minHeight="30"
+        defaultWidth="30" defaultHeight="34" defaultTop="14" defaultRight="5"
+        icon="ICON_TOOLBAR_MSFS_AUTOSAVE" buttonVisible="true" />
+</SimBase.Document>

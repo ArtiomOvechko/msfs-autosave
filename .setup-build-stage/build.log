@@ -1,0 +1,103 @@
+Collecting pyinstaller==6.16.0
+  Using cached pyinstaller-6.16.0-py3-none-win_amd64.whl.metadata (8.5 kB)
+Collecting altgraph (from pyinstaller==6.16.0)
+  Using cached altgraph-0.17.5-py2.py3-none-any.whl.metadata (7.5 kB)
+Collecting packaging>=22.0 (from pyinstaller==6.16.0)
+  Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pefile!=2024.8.26,>=2022.5.30 (from pyinstaller==6.16.0)
+  Using cached pefile-2023.2.7-py3-none-any.whl.metadata (1.4 kB)
+Collecting pyinstaller-hooks-contrib>=2025.8 (from pyinstaller==6.16.0)
+  Using cached pyinstaller_hooks_contrib-2026.10-py3-none-any.whl.metadata (16 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller==6.16.0)
+  Using cached pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Collecting setuptools>=42.0.0 (from pyinstaller==6.16.0)
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Using cached pyinstaller-6.16.0-py3-none-win_amd64.whl (1.4 MB)
+Using cached packaging-26.3-py3-none-any.whl (129 kB)
+Using cached pefile-2023.2.7-py3-none-any.whl (71 kB)
+Using cached pyinstaller_hooks_contrib-2026.10-py3-none-any.whl (463 kB)
+Using cached pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Using cached altgraph-0.17.5-py2.py3-none-any.whl (21 kB)
+Installing collected packages: altgraph, setuptools, pywin32-ctypes, pefile, packaging, pyinstaller-hooks-contrib, pyinstaller
+Successfully installed altgraph-0.17.5 packaging-26.3 pefile-2023.2.7 pyinstaller-6.16.0 pyinstaller-hooks-contrib-2026.10 pywin32-ctypes-0.2.3 setuptools-84.2.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\venv\Scripts\python.exe -m pip install --upgrade pip
+C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\msfs-autosave
+272 INFO: PyInstaller: 6.16.0, contrib hooks: 2026.10
+272 INFO: Python: 3.12.10
+309 INFO: Platform: Windows-11-10.0.26200-SP0
+309 INFO: Python environment: C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\venv
+309 INFO: wrote C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\MSFSAutosaveSetup.spec
+318 INFO: Removing temporary files and cleaning cache in C:\Users\artemovechko\AppData\Local\pyinstaller
+322 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\artemovechko',
+ 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312',
+ 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv',
+ 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages',
+ 'Z:\\WebstormProjects\\msfs-autosave']
+941 INFO: Appending 'datas' from .spec
+941 INFO: checking Analysis
+941 INFO: Building Analysis because Analysis-00.toc is non existent
+941 INFO: Looking for Python shared library...
+941 INFO: Using Python shared library: C:\Users\artemovechko\AppData\Local\Programs\Python\Python312\python312.dll
+941 INFO: Running Analysis Analysis-00.toc
+941 INFO: Target bytecode optimization level: 0
+941 INFO: Initializing module dependency graph...
+956 INFO: Initializing module graph hook caches...
+1008 INFO: Analyzing modules for base_library.zip ...
+3858 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5191 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7390 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+12200 INFO: Caching module dependency graph...
+12287 INFO: Analyzing Z:\WebstormProjects\msfs-autosave\installer.py
+12405 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+12405 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+13197 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13406 INFO: Processing module hooks (post-graph stage)...
+13413 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks'
+13440 INFO: Performing binary vs. data reclassification (935 entries)
+21579 INFO: Looking for ctypes DLLs
+21590 INFO: Analyzing run-time hooks ...
+21593 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21593 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\artemovechko\\AppData\\Local\\Temp\\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+21647 INFO: Creating base_library.zip...
+21682 INFO: Looking for dynamic libraries
+21979 INFO: Extra DLL search directories (AddDllDirectory): []
+21979 INFO: Extra DLL search directories (PATH): []
+22289 WARNING: Library not found: could not resolve 'bcrypt.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll'.
+22289 WARNING: Library not found: could not resolve 'VERSION.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\python312.dll'.
+22289 WARNING: Library not found: could not resolve 'IPHLPAPI.DLL', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\_socket.pyd'.
+22305 WARNING: Library not found: could not resolve 'bcrypt.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\libcrypto-3.dll'.
+22309 WARNING: Library not found: could not resolve 'NETAPI32.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\tcl86t.dll'.
+22309 WARNING: Library not found: could not resolve 'USERENV.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\tcl86t.dll'.
+22309 WARNING: Library not found: could not resolve 'IMM32.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\tk86t.dll'.
+22309 WARNING: Library not found: could not resolve 'COMDLG32.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\tk86t.dll'.
+22309 WARNING: Library not found: could not resolve 'COMCTL32.dll', dependency of 'C:\\Users\\artemovechko\\AppData\\Local\\Programs\\Python\\Python312\\DLLs\\tk86t.dll'.
+22340 INFO: Warnings written to C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\build\MSFSAutosaveSetup\warn-MSFSAutosaveSetup.txt
+22372 INFO: Graph cross-reference written to C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\build\MSFSAutosaveSetup\xref-MSFSAutosaveSetup.html
+22423 INFO: checking PYZ
+22423 INFO: Building PYZ because PYZ-00.toc is non existent
+22423 INFO: Building PYZ (ZlibArchive) C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\build\MSFSAutosaveSetup\PYZ-00.pyz
+22711 INFO: Building PYZ (ZlibArchive) C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\build\MSFSAutosaveSetup\PYZ-00.pyz completed successfully.
+22744 INFO: checking PKG
+22761 INFO: Building PKG because PKG-00.toc is non existent
+22761 INFO: Building PKG (CArchive) MSFSAutosaveSetup.pkg
+28024 INFO: Building PKG (CArchive) MSFSAutosaveSetup.pkg completed successfully.
+28067 INFO: Bootloader C:\Users\artemovechko\AppData\Local\Temp\msfs-autosave-setup-69b1d061ed8c4b90b4bf84f1538dda14\venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+28069 INFO: checking EXE
+28069 INFO: Building EXE because EXE-00.toc is non existent
+28069 INFO: Building EXE from EXE-00.toc
+28071 INFO: Copying bootloader EXE to Z:\WebstormProjects\msfs-autosave\dist\MSFSAutosaveSetup.exe
+28377 INFO: Copying icon to EXE
+28402 INFO: Copying 0 resources to EXE
+28402 INFO: Embedding manifest in EXE
+28423 INFO: Appending PKG archive to EXE
+28564 INFO: Fixing EXE headers
+28843 INFO: Building EXE from EXE-00.toc completed successfully.
+28888 INFO: Build complete! The results are available in: Z:\WebstormProjects\msfs-autosave\dist
+Setup ready at Z:\WebstormProjects\msfs-autosave\dist\MSFSAutosaveSetup.exe

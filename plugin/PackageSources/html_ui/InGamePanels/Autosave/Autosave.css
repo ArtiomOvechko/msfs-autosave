@@ -1,0 +1,66 @@
+html.autosave-page, body.autosave-page { height: 100%; margin: 0; }
+.autosave-page, #AutosavePanel, #AutosavePanel main { background-color: #18232e !important; }
+#AutosavePanel main {
+  box-sizing: border-box;
+  width: 100%;
+
+  padding: 1rem 2rem 1rem 1rem;
+  color: #f3f6fa;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.35;
+}
+fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+fieldset > * + * { margin-top: .96rem; }
+#AutosavePanel .toggle { position: relative; display: flex; align-items: center; }
+#AutosavePanel .toggle input {
+  position: absolute;
+  left: 0;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  opacity: 0;
+}
+#AutosavePanel .checkmark {
+  display: block;
+  position: relative;
+  flex: 0 0 1rem;
+  height: 1rem;
+  box-sizing: border-box;
+  border: 1px solid #a8b9c9;
+  border-radius: .12rem;
+  margin-right: .55rem;
+}
+#AutosavePanel .toggle input:checked + .checkmark {
+  background-color: #60d0ff;
+  border-color: #60d0ff;
+}
+#AutosavePanel .toggle input:checked + .checkmark::after {
+  content: "";
+  position: absolute;
+  left: 31%;
+  top: 10%;
+  width: 28%;
+  height: 56%;
+  border: solid #18232e;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+#AutosavePanel .toggle input:focus + .checkmark {
+  outline: 2px solid #60d0ff;
+  outline-offset: 2px;
+}
+.interval { display: block; }
+.interval output { display: block; font-size: .9em; }
+input { accent-color: #60d0ff; }
+#AutosavePanel #minutes {
+  display: block;
+  box-sizing: border-box;
+  width: calc(31.25% - .3125rem) !important;
+  min-width: 0;
+  max-width: 100%;
+  margin: .35rem 0 0;
+}
+fieldset:disabled { opacity: .55; }
+input:focus-visible { outline: 2px solid #60d0ff; outline-offset: 2px; }
+#state { margin: 1.92rem 0 0; overflow-wrap: break-word; }
+#state:empty { display: none; }

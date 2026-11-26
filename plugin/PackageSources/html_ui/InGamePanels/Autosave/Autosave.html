@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" class="autosave-page">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="/SCSS/common.css">
+  <link rel="stylesheet" href="/InGamePanels/Autosave/Autosave.css">
+  <script src="/JS/coherent.js"></script>
+  <script src="/JS/common.js"></script>
+  <script src="/JS/Services/ToolBarPanels.js"></script>
+  <script src="/JS/Services/CommBus.js"></script>
+  <link rel="import" href="/templates/ingameUi/ingameUi.html">
+</head>
+<body class="border-box autosave-page">
+  <ingame-ui id="AutosavePanel" panel-id="PANEL_MSFS_AUTOSAVE" title="Autosave"
+             class="ingameUiFrame" min-width="300" min-height="280">
+    <main aria-label="Autosave settings">
+      <fieldset id="settings" disabled>
+        <label class="toggle"><input id="enabled" type="checkbox"><span class="checkmark" aria-hidden="true"></span>Enable autosave</label>
+        <label class="interval" for="minutes">
+          Interval
+          <output id="interval" for="minutes">Every 5 minutes</output>
+        </label>
+        <input id="minutes" type="range" min="1" max="60" step="1" value="5">
+        <label class="toggle"><input id="increment" type="checkbox"><span class="checkmark" aria-hidden="true"></span>Keep each save</label>
+        <label class="toggle"><input id="time" type="checkbox"><span class="checkmark" aria-hidden="true"></span>Save in-game time</label>
+        <label class="toggle"><input id="weather" type="checkbox"><span class="checkmark" aria-hidden="true"></span>Save in-game weather</label>
+      </fieldset>
+      <p id="state" role="status"></p>
+    </main>
+  </ingame-ui>
+  <script src="/InGamePanels/Autosave/Autosave.js"></script>
+</body>
+</html>
