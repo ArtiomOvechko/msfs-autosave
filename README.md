@@ -10,11 +10,13 @@ It doesn't require any additional software to run – install the plugin once an
 
 **Note:** It doesn't save your custom aircraft state (like those with advanced flight models controlled by add-ons), just basic configuration such as running engine, fuel level, avionics on, etc.
 
-## Install
+## How to run
 
-1. Close MSFS, download `dist/MSFSAutosaveSetup.zip`, extract the complete folder, and run `MSFSAutosaveSetup.exe` inside it. You can paste your **MSFS root folder** path or select it with **Browse**, then click **Install**.
+1. Close MSFS. 
+2. Download https://github.com/ArtiomOvechko/msfs-autosave/blob/main/dist/MSFSAutosaveSetup.zip, and run `MSFSAutosaveSetup.exe` inside it. 
+3. Start MSFS, enter Free Flight, and open **Autosave** from the in-flght toolbar.
 
-2. Start MSFS, enter Free Flight, and open **Autosave** from the in-flght toolbar.
+It's a one-time setup - once installed, it's always available in the game. If you need to update the plugin, download a fresh copy and run the installer again.
 
 ## In-flight controls
 
