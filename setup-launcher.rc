@@ -1,0 +1,38 @@
+#include <windows.h>
+1 ICON "setup.ico"
+
+1 RT_MANIFEST
+BEGIN
+    "<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>"
+    "<trustInfo xmlns='urn:schemas-microsoft-com:asm.v3'><security><requestedPrivileges>"
+    "<requestedExecutionLevel level='asInvoker' uiAccess='false'/>"
+    "</requestedPrivileges></security></trustInfo>"
+    "<application xmlns='urn:schemas-microsoft-com:asm.v3'><windowsSettings>"
+    "<dpiAware xmlns='http://schemas.microsoft.com/SMI/2005/WindowsSettings'>true</dpiAware>"
+    "</windowsSettings></application></assembly>"
+END
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Artem Ovechko\0"
+            VALUE "FileDescription", "MSFS Autosave Setup\0"
+            VALUE "FileVersion", "1.0.0.0\0"
+            VALUE "InternalName", "MSFSAutosaveSetup\0"
+            VALUE "OriginalFilename", "MSFSAutosaveSetup.exe\0"
+            VALUE "ProductName", "MSFS Autosave\0"
+            VALUE "ProductVersion", "1.0.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

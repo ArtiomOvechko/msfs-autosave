@@ -12,7 +12,7 @@ It doesn't require any additional software to run – install the plugin once an
 
 ## Install
 
-1. Close MSFS and run https://github.com/ArtiomOvechko/msfs-autosave/blob/main/dist/MSFSAutosaveSetup.exe. You can paste your **MSFS root folder** path or select it with **Browse**, then click **Install**.
+1. Close MSFS, download `dist/MSFSAutosaveSetup.zip`, extract the complete folder, and run `MSFSAutosaveSetup.exe` inside it. You can paste your **MSFS root folder** path or select it with **Browse**, then click **Install**.
 
 2. Start MSFS, enter Free Flight, and open **Autosave** from the in-flght toolbar.
 
@@ -30,7 +30,7 @@ To uninstall, close MSFS, run Setup again, select the installation folder, and c
 
 ## Build
 
-To build Setup from the compiled WASM in dist, install x64 Python with Tkinter and the Python launcher on the build machine, then run:
+To build Setup from the compiled WASM in dist, install x64 Python with Tkinter and the Python launcher, Visual C++ x64 build tools, and the Windows SDK on the build machine, then run:
 
     .\build-setup.ps1
 
@@ -38,4 +38,6 @@ To compile the WASM from source as well, install the MSFS 2020 SDK Core on the b
 
     .\build.ps1 -SdkRoot 'C:\MSFS SDK'
 
-Both commands create dist\MSFSAutosaveSetup.exe. The build generates the add-on package and embeds it in Setup. Use -ModuleOnly with build.ps1 to compile only the WASM.
+Both commands create `dist\MSFSAutosaveSetup.zip` and an unpacked `dist\MSFSAutosaveSetup` folder containing Setup, its runtime, and the add-on package. Extract the complete ZIP before running Setup. Use -ModuleOnly with build.ps1 to compile only the WASM.
+
+Setup uses a small Windows launcher linked to CPython's public API. Its Python runtime, readable installer source, and add-on payload are distributed as ordinary files. Python is bundled with Setup, so users can run it without installing Python separately.

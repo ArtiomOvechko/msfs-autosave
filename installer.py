@@ -362,7 +362,7 @@ class Installer:
         self.root = root
         root.title('MSFS Autosave Setup')
         root.resizable(False, False)
-        self.assets = Path(getattr(sys, '_MEIPASS', Path(__file__).parent))
+        self.assets = Path(__file__).resolve().parent
         icon = self.assets / 'setup.ico'
         if sys.platform == 'win32' and icon.is_file():
             try:
